@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tour à tour — Chacun sa bulle de parole</title>
+<meta name="description" content="Tour à tour : partagez le temps de parole autour d'une table, en jouant. Sans compte, sans publicité, sans Internet.">
+<style>
+  :root { --ink:#2B2833; --ink2:#5d5660; --paper:#FFF3E2; --accent:#FF8A00; }
+  * { box-sizing:border-box; }
+  body { font-family:system-ui,sans-serif; margin:0; background:var(--paper); color:var(--ink); line-height:1.55; }
+  main { max-width:46rem; margin:0 auto; padding:2rem 1rem 3rem; }
+  h1 { font-size:2.2rem; margin:0 0 .3rem; }
+  h2 { font-size:1.35rem; margin:2.2rem 0 .6rem; }
+  h3 { font-size:1.05rem; margin:1.2rem 0 .2rem; }
+  p { margin:.4rem 0; }
+  .tag { font-size:1.2rem; color:var(--ink2); font-weight:700; }
+  .meta { color:var(--ink2); font-size:.95rem; }
+  a { color:#7a4dff; }
+  .dl { display:inline-block; margin:1rem 0; padding:.8rem 1.4rem; background:var(--ink); color:#fff; border-radius:999px; font-weight:800; text-decoration:none; }
+  img { max-width:100%; height:auto; border-radius:18px; }
+  .hero { border-radius:22px; margin:1.2rem 0; }
+  figure { margin:1.2rem 0; }
+  figcaption { color:var(--ink2); font-size:.9rem; text-align:center; margin-top:.3rem; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1rem; }
+  .shots img { border:2px solid #EADBC4; }
+  ul { padding-left:1.2rem; }
+  .fine { color:var(--ink2); font-size:.9rem; }
+  footer { margin-top:2.5rem; padding-top:1rem; border-top:2px solid #EADBC4; color:var(--ink2); font-size:.9rem; }
+</style></head>
+<body><main>
+
+<h1>Tour à tour</h1>
+<p class="tag">Chacun sa bulle de parole. À qui le tour ?</p>
+<p>Une petite appli pour partager le temps de parole autour d'une table : repas de famille, réunion, jeu, classe, atelier. Chaque personne a sa bulle avec son personnage, la parole circule, et le temps se compte en douceur. Sans compte, sans publicité, sans Internet.</p>
+<p class="meta">Android 7 ou plus &middot; installation par fichier APK, pas encore sur le Play Store &middot; <a href="https://github.com/manudss/tour-a-tour">code source sur GitHub</a></p>
+<p><a class="dl" href="https://github.com/manudss/tour-a-tour/releases/latest">Télécharger la dernière version (APK)</a></p>
+
+<img class="hero" src="img/hero-presentation.png" alt="Cinq personnages dans des bulles de couleur sous le titre Tour à tour : chacun sa bulle de parole, à qui le tour ?">
+
+<h2>Comment ça marche</h2>
+<h3>Créez vos personnes</h3>
+<p>32 personnages à personnaliser : enfants, ados, adultes, aînés, couleurs de peau, de cheveux et de t-shirt au choix. Marquez les habitués en favoris.</p>
+<h3>Lancez une session</h3>
+<p>Les bulles s'installent autour de la table. Touchez une bulle pour donner la parole : un compte à rebours démarre et un anneau se remplit.</p>
+<h3>Laissez tourner</h3>
+<p>Si quelqu'un dépasse, un arc rouge repart par-dessus l'anneau, sans alarme ni jugement. « Personne suivante » propose celle ou celui qui a le moins parlé.</p>
+<h3>Suivez l'équilibre</h3>
+<p>La pastille de chacun compte ses tours, du vert (équilibré) vers le rouge. Le bilan de session et le tableau de bord gardent tous les temps de parole.</p>
+
+<h2>L'appli en images</h2>
+<p class="fine">Captures de l'application elle-même, avec des prénoms fictifs.</p>
+<div class="shots">
+  <figure><img src="img/accueil.png" alt="Accueil : sept personnes enregistrées avec leurs personnages, bouton Nouvelle session"><figcaption>Vos personnes</figcaption></figure>
+  <figure><img src="img/personnages.png" alt="Éditeur de personnage : choix du visage parmi 32 modèles, par catégorie d'âge"><figcaption>32 personnages</figcaption></figure>
+  <figure><img src="img/session.png" alt="Session en cours : Mamie parle depuis 1:11, les bulles des autres autour, parole cumulée 5:57"><figcaption>La table en session</figcaption></figure>
+  <figure><img src="img/depassement.png" alt="Dépassement : Léo parle depuis 2:22, arc rouge sur l'anneau, message dépassement tranquille"><figcaption>Dépassement en douceur</figcaption></figure>
+  <figure><img src="img/bilan.png" alt="Bilan de session : parole cumulée 5:57, 18 prises, bulles proportionnelles aux temps de parole"><figcaption>Le bilan</figcaption></figure>
+  <figure><img src="img/tableau-de-bord.png" alt="Tableau de bord : sessions, parole totale, moyenne par prise, répartition par personne"><figcaption>Tableau de bord</figcaption></figure>
+</div>
+
+<h2>Ce que fait l'appli</h2>
+<h3>Des bulles à taille parlante</h3>
+<p>Plus une personne a parlé, plus sa bulle grandit. L'équilibre de la table se voit d'un coup d'œil.</p>
+<h3>Une suggestion équitable</h3>
+<p>« Personne suivante » propose qui a le moins parlé. Rien n'oblige à la suivre : touchez la bulle de votre choix.</p>
+<h3>Pause, reprise, annulation</h3>
+<p>Mettez la session en pause, reprenez-la, ou annulez la dernière prise de parole en cas d'erreur.</p>
+<h3>Invités éphémères</h3>
+<p>Ajoutez un invité en cours de session : il compte pour cette fois seulement et n'est pas enregistré.</p>
+<h3>Historique et statistiques</h3>
+<p>Toutes les sessions, par semaine, par mois ou depuis le début. Rouvrez un bilan, ou supprimez une session pour la retirer des statistiques.</p>
+<h3>Hors ligne</h3>
+<p>Tout est enregistré sur l'appareil. L'appli n'a pas l'autorisation d'accéder à Internet.</p>
+<h3>Sans compte</h3>
+<p>Pas de compte, pas de publicité, pas de mesure d'audience, aucune autorisation demandée.</p>
+
+<h2>Confidentialité</h2>
+<p>Tour à tour ne collecte aucune donnée personnelle : les prénoms, personnages et sessions restent dans le stockage privé de l'application, sur votre téléphone. Le détail est dans la <a href="confidentialite.html">politique de confidentialité</a>, aussi accessible depuis les réglages de l'appli.</p>
+
+<footer>
+<p>Code source et contact : <a href="https://github.com/manudss/tour-a-tour">github.com/manudss/tour-a-tour</a> &middot; <a href="confidentialite.html">Politique de confidentialité</a></p>
+<p class="fine">Les prénoms et personnages des captures sont fictifs.</p>
+</footer>
+
+</main></body></html>
